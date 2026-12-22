@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پنل مدیریت — رزگلد بیوتی (دمو)</title>
+<link rel="stylesheet" href="assets/main.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="logo__mark">ر</span> رزگلد بیوتی</a>
+    <nav class="nav">
+      <a href="index.html">خانه</a><a href="shop.html">فروشگاه</a>
+      <a href="booking.html">نوبت آنلاین</a>
+      <a href="wallet.html">کیف پول</a><a class="is-active" href="admin.html">پنل مدیریت</a>
+      <a class="header-cta" href="booking.html">رزرو نوبت</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="wrap">
+    <div class="section__head"><h2>پنل مدیریت سالن</h2><p>نوبت‌ها، خدمات، کارمندان، محصولات، سفارش‌ها، کیف پول و تنظیمات.</p></div>
+    <div class="admin-top">
+      <div class="stat"><div class="n">۲۸</div><div class="l">نوبت امروز</div></div>
+      <div class="stat"><div class="n">۱۲</div><div class="l">سفارش امروز</div></div>
+      <div class="stat"><div class="n">۴٬۸۰۰٬۰۰۰</div><div class="l">فروش امروز (تومان)</div></div>
+      <div class="stat"><div class="n">۳</div><div class="l">نوبت در انتظار</div></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px" class="admin-grid">
+      <div class="panel">
+        <h3 style="margin-top:0">نوبت‌های امروز</h3>
+        <table>
+          <tr><th>ساعت</th><th>خدمت</th><th>کارمند</th><th>وضعیت</th></tr>
+          <tr><td>۱۰:۰۰</td><td>طراحی ناخن</td><td>نگین</td><td><span class="badge badge--ok">تأییدشده</span></td></tr>
+          <tr><td>۱۱:۳۰</td><td>میکاپ</td><td>رزا</td><td><span class="badge badge--ok">تأییدشده</span></td></tr>
+          <tr><td>۱۳:۰۰</td><td>رنگ و مش</td><td>سارا</td><td><span class="badge badge--wait">در انتظار</span></td></tr>
+          <tr><td>۱۶:۰۰</td><td>اکستنشن</td><td>هستی</td><td><span class="badge badge--ok">تأییدشده</span></td></tr>
+        </table>
+      </div>
+      <div class="panel">
+        <h3 style="margin-top:0">آخرین سفارش‌ها</h3>
+        <table>
+          <tr><th>مشتری</th><th>محصول</th><th>مبلغ</th><th>وضعیت</th></tr>
+          <tr><td>س. محمدی</td><td>سرم ویتامین C</td><td>۴۲۰٬۰۰۰</td><td><span class="badge badge--ok">پرداخت‌شده</span></td></tr>
+          <tr><td>ن. رضایی</td><td>ست براش</td><td>۳۸۰٬۰۰۰</td><td><span class="badge badge--wait">در حال ارسال</span></td></tr>
+          <tr><td>ه. کریمی</td><td>رژ لب مات</td><td>۲۱۰٬۰۰۰</td><td><span class="badge badge--ok">پرداخت‌شده</span></td></tr>
+        </table>
+      </div>
+      <div class="panel">
+        <h3 style="margin-top:0">خدمات و قیمت‌ها</h3>
+        <table>
+          <tr><th>خدمت</th><th>مدت</th><th>قیمت</th></tr>
+          <tr><td>میکاپ حرفه‌ای</td><td>۹۰ دقیقه</td><td>۴۵۰٬۰۰۰</td></tr>
+          <tr><td>رنگ و مش</td><td>۱۲۰ دقیقه</td><td>۸۰۰٬۰۰۰</td></tr>
+          <tr><td>طراحی ناخن</td><td>۶۰ دقیقه</td><td>۳۵۰٬۰۰۰</td></tr>
+        </table>
+      </div>
+      <div class="panel">
+        <h3 style="margin-top:0">تنظیمات سالن</h3>
+        <div class="field"><label>نام سالن</label><input type="text" value="سالن زیبایی رزگلد"></div>
+        <div class="field"><label>نام اپلیکیشن</label><input type="text" value="رزگلد بیوتی"></div>
+        <div class="field"><label>پالت رنگ</label><select><option>طلایی براق و سفید صدفی</option><option>طلایی و صورتی</option><option>طلایی و ارغوانی</option></select></div>
+        <div class="field"><label>تلفن سالن</label><input type="text" value="۰۲۱-۰۰۰۰۰۰۰۰"></div>
+        <button class="btn btn--primary">ذخیرهٔ تنظیمات</button>
+      </div>
+    </div>
+    <div class="demo-note">دموی استاتیک — نمایندهٔ پنل مدیریت افزونهٔ «Salon Core».</div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div><h4>رزگلد بیوتی</h4><p style="font-size:13.5px;color:#cfc1a6;margin:0">سالن زیبایی و فروشگاه لوازم آرایشی؛ نوبت‌دهی آنلاین، کیف پول و پرداخت امن.</p></div>
+    <div><h4>دسترسی سریع</h4><a href="booking.html">نوبت آنلاین</a><a href="shop.html">فروشگاه</a><a href="wallet.html">کیف پول</a></div>
+    <div><h4>مدیریت</h4><a href="admin.html">پنل مدیریت</a><a href="booking.html">پیگیری نوبت</a></div>
+  </div>
+  <div class="wrap"><div class="foot-note">© ۱۴۰۵ رزگلد بیوتی — نمونهٔ نمایشی. ساخته‌شده توسط Roxana Khaleghi.</div></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* هستهٔ سالن: فرم نوبت‌دهی، کیف پول، کارت‌ها و پنل مدیریت.
+   همهٔ رنگ‌ها از متغیرهای پالت می‌آیند؛ پیش‌فرض = پالت «کورال و طلایی». */
+
+:root {
+	/* رنگ‌های پالت از SL_Settings::css_variables() می‌آیند؛ این‌جا فقط توکن‌های ساختاری می‌مانند. */
+	--sl-ink: #2b2730;
+	--sl-muted: #6d6a75;
+	--sl-line: #eceaf0;
+}
+
+.sl-booking, .sl-wallet, .sl-track { direction: rtl; text-align: right; font-family: inherit; }
+.sl-booking__form { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; background: var(--sl-glass-bg); border: 1px solid var(--sl-glass-border); padding: 22px; border-radius: 18px; box-shadow: 0 10px 30px var(--sl-gold-glow); backdrop-filter: blur(6px); }
+.sl-field { display: flex; flex-direction: column; gap: 6px; }
+.sl-field--wide { grid-column: 1 / -1; }
+.sl-field label { font-weight: 600; color: var(--sl-ink); font-size: 14px; }
+.sl-field select, .sl-field input, .sl-field textarea { padding: 11px 12px; border: 1px solid var(--sl-line); border-radius: 10px; font-family: inherit; font-size: 15px; background: #fff; }
+.sl-field select:focus, .sl-field input:focus, .sl-field textarea:focus { outline: none; border-color: var(--sl-primary); box-shadow: 0 0 0 3px var(--sl-soft); }
+.sl-slots { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; padding: 12px; background: var(--sl-soft); border-radius: 12px; }
+.sl-slots__hint { color: var(--sl-muted); font-size: 14px; margin: 0; }
+.sl-slot { padding: 8px 14px; border: 1px solid var(--sl-line); border-radius: 999px; background: #fff; cursor: pointer; font-family: inherit; font-size: 14px; transition: all .15s; }
+.sl-slot:hover { border-color: var(--sl-primary); }
+.sl-slot.is-selected { background: var(--sl-deep); color: #fff; border-color: var(--sl-deep); }
+.sl-btn { display: inline-block; padding: 11px 20px; border: none; border-radius: 999px; background: var(--sl-line); color: var(--sl-ink); cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 600; text-decoration: none; transition: all .15s; }
+.sl-btn:hover { opacity: .92; }
+.sl-btn--primary { background: var(--sl-cta); color: var(--sl-cta-text); }
+.sl-btn--ghost { background: transparent; border: 1px solid var(--sl-primary); color: var(--sl-deep); }
+.sl-btn--danger { background: #fdecec; color: #b23b3b; }
+.sl-btn--lg { padding: 14px 34px; font-size: 17px; }
+.sl-field--submit { align-items: flex-start; }
+.sl-deposit { margin: 0; color: var(--sl-muted); font-size: 13px; }
+.sl-alert { padding: 12px 16px; border-radius: 12px; margin: 0 0 14px; }
+.sl-alert--error { background: #fdecec; color: #b23b3b; }
+.sl-alert--ok { background: #e9f7ef; color: #1f7a4d; }
+.sl-booking__result { margin-top: 16px; }
+
+.sl-wallet { background: var(--sl-glass-bg); border: 1px solid var(--sl-glass-border); padding: 24px; border-radius: 18px; box-shadow: 0 10px 30px var(--sl-gold-glow); backdrop-filter: blur(6px); max-width: 560px; }
+.sl-wallet__balance { display: flex; justify-content: space-between; align-items: center; background: linear-gradient(135deg, var(--sl-soft), var(--sl-gold-light)); padding: 16px 20px; border-radius: 14px; margin-bottom: 18px; }
+.sl-wallet__balance strong { color: var(--sl-deep); font-size: 22px; }
+.sl-wallet__form { display: flex; gap: 10px; align-items: end; flex-wrap: wrap; }
+.sl-wallet__form label { width: 100%; font-weight: 600; color: var(--sl-ink); }
+.sl-wallet__form input { flex: 1; min-width: 160px; padding: 11px 12px; border: 1px solid var(--sl-line); border-radius: 10px; font-family: inherit; }
+.sl-wallet__hint { color: var(--sl-muted); font-size: 13px; margin-top: 12px; line-height: 1.9; }
+
+.sl-track__form { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; background: var(--sl-glass-bg); border: 1px solid var(--sl-glass-border); padding: 18px; border-radius: 16px; box-shadow: 0 8px 24px var(--sl-gold-glow); backdrop-filter: blur(6px); }
+.sl-track__card { margin-top: 18px; background: var(--sl-glass-bg); border: 1px solid var(--sl-glass-border); padding: 20px; border-radius: 16px; box-shadow: 0 8px 24px var(--sl-gold-glow); backdrop-filter: blur(6px); }
+.sl-track__card ul { list-style: none; padding: 0; margin: 0 0 14px; }
+.sl-track__card li { padding: 6px 0; border-bottom: 1px dashed var(--sl-line); }
+
+.sl-services-grid, .sl-staff-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
+.sl-service-card, .sl-staff-card { background: var(--sl-glass-bg); border: 1px solid var(--sl-glass-border); border-radius: 16px; padding: 16px; box-shadow: 0 8px 24px var(--sl-gold-glow); backdrop-filter: blur(6px); text-align: center; }
+.sl-service-card__img img, .sl-staff-card__img img { border-radius: 12px; width: 100%; height: auto; }
+.sl-service-card__title, .sl-staff-card h3 { color: var(--sl-ink); margin: 10px 0 6px; }
+.sl-service-card__desc, .sl-staff-card p { color: var(--sl-muted); font-size: 14px; }
+.sl-service-card__meta { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+.sl-service-card__meta strong { color: var(--sl-deep); }
+
+.sl-app-install { position: fixed; inset-inline-end: 18px; bottom: 18px; z-index: 9999; }
+.sl-app-install__btn { display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 8px 24px var(--sl-gold-glow); background: #fff; border: 1px solid var(--sl-glass-border); }
+.sl-app-install__btn img { border-radius: 6px; }
+
+/* ---------------------------------------------------------------------------
+   پنل مدیریت سالن (با همان پالت سایت)
+   --------------------------------------------------------------------------- */
+.sl-admin h1 { color: var(--sl-deep); }
+.sl-admin h2 { color: var(--sl-ink); margin-top: 28px; }
+.sl-admin .sl-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 18px 0 26px; }
+.sl-admin .sl-card { background: #fff; border: 1px solid var(--sl-line); border-inline-start: 4px solid var(--sl-primary); border-radius: 14px; padding: 18px 20px; box-shadow: 0 6px 18px rgba(24, 18, 26, .05); }
+.sl-admin .sl-card span { display: block; color: var(--sl-muted); font-size: 13px; margin-bottom: 6px; }
+.sl-admin .sl-card strong { font-size: 26px; color: var(--sl-deep); }
+.sl-admin .button-primary, .sl-admin .button-primary:focus { background: var(--sl-deep) !important; border-color: var(--sl-deep) !important; box-shadow: none; }
+.sl-admin .button-primary:hover { background: var(--sl-deep) !important; border-color: var(--sl-deep) !important; filter: brightness(1.12); }
+.sl-admin table.widefat thead th { border-bottom: 2px solid var(--sl-soft); }
+.sl-admin .sl-settings .form-table th { color: var(--sl-ink); }
+.sl-admin #sl-logo-preview img { border: 1px solid var(--sl-line); border-radius: 10px; }
+.sl-admin #sl-palette { min-width: 320px; }
+
+@media (max-width: 640px) {
+  .sl-booking__form { grid-template-columns: 1fr; padding: 16px; }
+  .sl-wallet { padding: 18px; }
+}
+
+/* کارت خدمات (بازطراحی) -------------------------------------------------- */
+.sl-services-grid { grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.sl-service-card { padding: 0; overflow: hidden; text-align: right; border-radius: 20px; background: #fff; border: 1px solid var(--sl-line); box-shadow: 0 12px 30px rgba(24,18,26,.08); transition: transform .25s ease, box-shadow .25s ease; display: flex; flex-direction: column; }
+.sl-service-card:hover { transform: translateY(-6px); box-shadow: 0 22px 48px rgba(201,162,39,.28); border-color: var(--sl-accent); }
+.sl-service-card__media { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; }
+.sl-service-card__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.sl-service-card:hover .sl-service-card__media img { transform: scale(1.06); }
+.sl-service-card__time { position: absolute; bottom: 10px; inset-inline-start: 10px; background: rgba(36,31,25,.72); color: #fff; font-size: 12px; padding: 4px 10px; border-radius: 999px; backdrop-filter: blur(4px); }
+.sl-service-card__body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+.sl-service-card__title { margin: 0 0 6px; font-size: 18px; color: var(--sl-ink); }
+.sl-service-card__desc { color: var(--sl-muted); font-size: 14px; margin: 0 0 14px; flex: 1; }
+.sl-service-card__meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; }
+.sl-service-card__price { color: var(--sl-deep); font-size: 17px; white-space: nowrap; }
+.sl-service-card__price small { font-size: 12px; color: var(--sl-muted); font-weight: 400; }
+.sl-service-card__cta { padding: 9px 16px; font-size: 14px; }
+@media (max-width: 900px) { .sl-services-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .sl-services-grid { grid-template-columns: 1fr; } }
+
+/* کارت تیم (بازطراحی) ---------------------------------------------------- */
+.sl-staff-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 22px; }
+.sl-staff-card { position: relative; overflow: hidden; background: #fff; border: 1px solid var(--sl-line); border-radius: 22px; padding: 26px 18px 22px; text-align: center; box-shadow: 0 12px 30px rgba(24,18,26,.07); transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.sl-staff-card::before { content: ''; position: absolute; inset: 0 0 auto; height: 96px; background: linear-gradient(180deg, var(--sl-soft), transparent); }
+.sl-staff-card:hover { transform: translateY(-6px); box-shadow: 0 22px 48px rgba(201,162,39,.26); border-color: var(--sl-accent); }
+.sl-staff-card__media { position: relative; width: 116px; height: 116px; margin: 0 auto 14px; border-radius: 50%; overflow: hidden; border: 4px solid #fff; box-shadow: 0 0 0 3px var(--sl-primary), 0 10px 24px rgba(24,18,26,.15); display: grid; place-items: center; background: var(--sl-soft); }
+.sl-staff-card__media img { width: 100%; height: 100%; object-fit: cover; }
+.sl-staff-card__initials { font-size: 40px; font-weight: 800; color: var(--sl-deep); }
+.sl-staff-card h3 { position: relative; margin: 0 0 4px; font-size: 17px; color: var(--sl-ink); }
+.sl-staff-card .sl-staff-card__role { position: relative; color: var(--sl-deep); font-size: 13px; font-weight: 600; margin: 0; }

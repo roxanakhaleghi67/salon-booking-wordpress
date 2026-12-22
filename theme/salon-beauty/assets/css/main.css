@@ -1,0 +1,186 @@
+/* ==========================================================================
+   Salon Beauty — پوستهٔ سالن زیبایی رزگلد
+   ========================================================================== */
+
+:root {
+	/* رنگ‌های پالت تنها از SL_Settings::css_variables() می‌آیند (قابل تغییر از پنل).
+	   این‌جا فقط توکن‌های ساختاری و خنثی می‌مانند. */
+	--sl-ink: #2b2730;
+	--sl-muted: #6d6a75;
+	--sl-line: #eceaf0;
+	--sl-radius: 18px;
+	--sl-shadow: 0 14px 38px rgba(24, 18, 26, .10);
+	--sl-font: "Vazirmatn", "IRANSans", Tahoma, sans-serif;
+}
+
+body.salon-beauty {
+	font-family: var(--sl-font);
+	color: var(--sl-ink);
+	background: #fff;
+	line-height: 1.9;
+}
+
+.salon-wrap { width: min(1180px, 92vw); margin-inline: auto; }
+
+/* پنهان‌کردن فوتر پیش‌فرض آسترا (فوتر اختصاصی سالن نمایش داده می‌شود) */
+body.salon-beauty .site-footer { display: none; }
+
+/* دکمه‌ها ---------------------------------------------------------------- */
+.salon-btn {
+	display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+	padding: 12px 26px; border-radius: 999px; font-weight: 700; font-size: 15px;
+	text-decoration: none; border: 2px solid transparent; cursor: pointer;
+	transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+	font-family: inherit;
+}
+.salon-btn--primary { background: var(--sl-cta); color: var(--sl-cta-text); box-shadow: 0 10px 24px var(--sl-gold-glow); }
+.salon-btn--primary:hover { transform: translateY(-2px); color: var(--sl-cta-text); }
+.salon-btn--outline { background: transparent; border-color: var(--sl-primary); color: var(--sl-deep); }
+.salon-btn--outline:hover { background: var(--sl-soft); }
+.salon-btn--light { background: #fff; color: var(--sl-deep); }
+.salon-btn--light:hover { transform: translateY(-2px); }
+
+/* نوار اعلان ------------------------------------------------------------- */
+.salon-announce { background: var(--sl-deep); color: #fff; font-size: 13px; text-align: center; padding: 8px 0; }
+
+/* هدر -------------------------------------------------------------------- */
+.ast-header-break-point .ast-mobile-header-wrap .ast-builder-grid-row { border: none; }
+.salon-header-contact { display: flex; gap: 16px; align-items: center; font-size: 13px; }
+.salon-header-contact__item { color: var(--sl-deep); text-decoration: none; font-weight: 600; }
+.salon-header-contact__item:hover { color: var(--sl-primary); }
+.site-logo-img { max-height: 56px; width: auto; }
+
+/* هیرو ------------------------------------------------------------------- */
+.salon-hero { background: radial-gradient(1200px 500px at 90% -10%, var(--sl-soft), transparent), linear-gradient(180deg, #fff, var(--sl-soft)); padding: 70px 0 60px; overflow: hidden; }
+.salon-hero__inner { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; }
+.salon-eyebrow { color: var(--sl-deep); font-weight: 700; letter-spacing: .5px; margin: 0 0 10px; }
+.salon-hero h1 { font-size: clamp(30px, 4.4vw, 52px); line-height: 1.5; margin: 0 0 16px; color: var(--sl-deep); }
+.salon-hero__lead { font-size: 18px; color: var(--sl-muted); max-width: 46ch; margin-bottom: 26px; }
+.salon-hero__actions { display: flex; gap: 14px; flex-wrap: wrap; }
+.salon-hero__phone { margin-top: 18px; color: var(--sl-muted); }
+.salon-hero__phone a { color: var(--sl-deep); font-weight: 700; text-decoration: none; }
+.salon-hero__art { position: relative; min-height: 320px; display: grid; place-items: center; }
+.salon-hero__blob { position: absolute; width: 320px; height: 320px; border-radius: 46% 54% 60% 40% / 50% 45% 55% 50%; background: linear-gradient(135deg, var(--sl-primary), var(--sl-accent)); opacity: .85; filter: blur(2px); box-shadow: 0 0 70px var(--sl-gold-glow); animation: sl-float 9s ease-in-out infinite; }
+.salon-hero__blob--2 { width: 220px; height: 220px; inset-inline-start: 12%; top: 8%; background: linear-gradient(135deg, var(--sl-soft), var(--sl-primary)); opacity: .6; animation-delay: -3s; }
+.salon-hero__logo img { position: relative; max-width: 220px; background: #fff; border-radius: 50%; padding: 14px; box-shadow: var(--sl-shadow); }
+.salon-hero__mark { position: relative; width: 200px; height: 200px; border-radius: 50%; background: #fff; color: var(--sl-deep); font-size: 68px; font-weight: 800; display: grid; place-items: center; box-shadow: var(--sl-shadow); }
+@keyframes sl-float { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-18px) rotate(6deg); } }
+
+/* مزیت‌ها --------------------------------------------------------------- */
+.salon-features { padding: 0 0 10px; margin-top: -30px; }
+.salon-features__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.salon-feature { background: var(--sl-glass-bg); border: 1px solid var(--sl-glass-border); border-radius: var(--sl-radius); padding: 26px; box-shadow: var(--sl-shadow); backdrop-filter: blur(6px); text-align: center; }
+.salon-feature__icon { display: inline-grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: var(--sl-soft); color: var(--sl-deep); font-size: 22px; margin-bottom: 12px; box-shadow: 0 0 0 3px var(--sl-gold-glow); }
+.salon-feature h3 { margin: 6px 0; color: var(--sl-deep); font-size: 18px; }
+.salon-feature p { color: var(--sl-muted); margin: 0; font-size: 14px; }
+
+/* بخش‌ها ----------------------------------------------------------------- */
+.salon-section { padding: 64px 0; }
+.salon-section__head { text-align: center; margin-bottom: 34px; }
+.salon-section__head h2 { font-size: clamp(24px, 3vw, 34px); color: var(--sl-deep); margin: 0 0 8px; }
+.salon-section__head p { color: var(--sl-muted); margin: 0; }
+.salon-section__cta { text-align: center; margin-top: 28px; }
+.salon-services { background: #fff; }
+.salon-team { background: linear-gradient(180deg, var(--sl-soft), #fff); }
+
+/* فروشگاه ---------------------------------------------------------------- */
+.salon-products-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.salon-product-card { background: var(--sl-glass-bg); border: 1px solid var(--sl-glass-border); border-radius: var(--sl-radius); padding: 14px; box-shadow: var(--sl-shadow); backdrop-filter: blur(6px); display: flex; flex-direction: column; text-align: center; transition: transform .15s; }
+.salon-product-card:hover { transform: translateY(-4px); }
+.salon-product-card__img { position: relative; display: block; border-radius: 12px; overflow: hidden; }
+.salon-product-card__img img { width: 100%; height: auto; display: block; }
+.salon-badge { position: absolute; top: 10px; inset-inline-start: 10px; background: var(--sl-gold-gradient); color: var(--sl-gold-ink); font-size: 12px; padding: 3px 10px; border-radius: 999px; }
+.salon-product-card__title { font-size: 15px; margin: 12px 0 6px; min-height: 44px; }
+.salon-product-card__title a { color: var(--sl-ink); text-decoration: none; }
+.salon-product-card__price { color: var(--sl-deep); font-weight: 700; margin-bottom: 12px; }
+.salon-product-card .salon-btn { width: 100%; }
+
+/* نوار فراخوان ----------------------------------------------------------- */
+.salon-cta-band { background: var(--sl-deep); color: #fff; }
+.salon-cta-band__inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 46px 0; flex-wrap: wrap; }
+.salon-cta-band h2 { color: #fff; margin: 0 0 6px; }
+.salon-cta-band p { margin: 0; opacity: .9; }
+
+/* تماس ------------------------------------------------------------------- */
+.salon-contact__grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 30px; align-items: start; }
+.salon-contact h2 { color: var(--sl-deep); }
+.salon-contact a { color: var(--sl-deep); }
+.salon-contact__hours { background: var(--sl-soft); border-radius: var(--sl-radius); padding: 24px; }
+.salon-contact__hours h3 { margin-top: 0; color: var(--sl-deep); }
+
+/* صفحه‌های داخلی --------------------------------------------------------- */
+body.salon-beauty .ast-container { max-width: min(1180px, 92vw); }
+body.salon-beauty .entry-title, body.salon-beauty h1.entry-title { color: var(--sl-deep); }
+body.salon-beauty .ast-breadcrumbs { color: var(--sl-muted); }
+
+/* ووکامرس ---------------------------------------------------------------- */
+body.salon-beauty ul.products { gap: 20px; }
+body.salon-beauty ul.products li.product { border-radius: var(--sl-radius); overflow: hidden; box-shadow: var(--sl-shadow); padding: 0 0 14px; background: #fff; }
+body.salon-beauty ul.products li.product .woocommerce-loop-product__title { color: var(--sl-ink); }
+body.salon-beauty ul.products li.product .price { color: var(--sl-deep); font-weight: 700; }
+body.salon-beauty .woocommerce a.button, body.salon-beauty .woocommerce button.button, body.salon-beauty .woocommerce input.button,
+body.salon-beauty .woocommerce #respond input#submit { background: var(--sl-deep); color: #fff; border-radius: 999px; }
+body.salon-beauty .woocommerce a.button.alt, body.salon-beauty .woocommerce button.button.alt { background: var(--sl-deep); }
+body.salon-beauty .woocommerce span.onsale { background: var(--sl-deep); }
+body.salon-beauty .woocommerce-message, body.salon-beauty .woocommerce-info { border-top-color: var(--sl-primary); }
+body.salon-beauty .woocommerce-message::before, body.salon-beauty .woocommerce-info::before { color: var(--sl-primary); }
+body.salon-beauty .woocommerce nav.woocommerce-pagination ul li a, body.salon-beauty .woocommerce nav.woocommerce-pagination ul li span { border-radius: 8px; }
+
+/* فوتر ------------------------------------------------------------------- */
+.salon-footer { background: linear-gradient(180deg, #241f27, #16131a); color: #e8e5ea; padding: 54px 0 0; margin-top: 40px; }
+.salon-footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 30px; }
+.salon-footer h3, .salon-footer h4 { color: #fff; margin: 0 0 12px; }
+.salon-footer a { color: #e8e5ea; text-decoration: none; }
+.salon-footer a:hover { color: var(--sl-accent); }
+.salon-footer__logo img { max-width: 130px; background: #fff; border-radius: 12px; padding: 8px; margin-bottom: 12px; }
+.salon-footer__menu { list-style: none; padding: 0; margin: 0; }
+.salon-footer__menu li { padding: 5px 0; }
+.salon-footer__bottom { border-top: 1px solid rgba(255,255,255,.12); margin-top: 34px; padding: 18px 0; font-size: 13px; text-align: center; }
+
+/* واکنش‌گرا --------------------------------------------------------------- */
+@media (max-width: 1024px) {
+	.salon-hero__inner { grid-template-columns: 1fr; text-align: center; }
+	.salon-hero__actions { justify-content: center; }
+	.salon-features__grid { grid-template-columns: 1fr; }
+	.salon-products-grid { grid-template-columns: repeat(2, 1fr); }
+	.salon-footer__grid { grid-template-columns: 1fr; }
+	.salon-contact__grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+	.salon-products-grid { grid-template-columns: 1fr; }
+	.salon-hero { padding: 44px 0; }
+}
+
+/* بنر خانه (بازطراحی) --------------------------------------------------- */
+.salon-hero { position: relative; background: radial-gradient(900px 420px at 88% 0%, rgba(232,199,102,.38), transparent 70%), radial-gradient(700px 380px at 4% 100%, var(--sl-soft), transparent 70%), linear-gradient(180deg, #fff, #fdfaf3); }
+.salon-hero__art { position: relative; display: grid; place-items: center; min-height: 440px; }
+.salon-hero__ring { position: absolute; z-index: 0; width: 90%; aspect-ratio: 1; border-radius: 50%; border: 2px dashed var(--sl-accent); opacity: .45; animation: sl-spin 46s linear infinite; }
+.salon-hero__blob { position: absolute; z-index: 0; width: 84%; aspect-ratio: 1; border-radius: 48% 52% 46% 54% / 54% 46% 54% 46%; background: linear-gradient(135deg, var(--sl-primary), var(--sl-accent)); opacity: .95; box-shadow: 0 0 80px var(--sl-gold-glow); animation: sl-float 9s ease-in-out infinite; }
+.salon-hero__blob--2 { width: 42%; inset-inline-start: 2%; top: 4%; background: linear-gradient(135deg, var(--sl-soft), var(--sl-primary)); opacity: .6; animation-delay: -3s; }
+.salon-hero__photo { position: relative; z-index: 1; width: 74%; aspect-ratio: 3 / 4; margin: 0; overflow: hidden; border-radius: 50% 50% 46% 46% / 54% 54% 46% 46%; border: 8px solid #fff; box-shadow: 0 26px 60px rgba(24,18,26,.22); }
+.salon-hero__photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.salon-hero__chip { position: absolute; z-index: 2; background: rgba(255,255,255,.96); color: var(--sl-deep); font-size: 13px; font-weight: 700; padding: 9px 15px; border-radius: 999px; box-shadow: var(--sl-shadow); animation: sl-float 7.5s ease-in-out infinite; }
+.salon-hero__chip--rating { top: 6%; inset-inline-end: 0; }
+.salon-hero__chip--book { bottom: 9%; inset-inline-start: 0; animation-delay: -2.5s; }
+.salon-hero__art .salon-hero__logo { position: absolute; z-index: 2; inset-block-end: 6%; inset-inline-end: 6%; }
+.salon-hero__art .salon-hero__logo img { max-width: 84px; border-radius: 18px; background: rgba(255,255,255,.94); padding: 8px; box-shadow: var(--sl-shadow); }
+.salon-hero__ticks { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; padding: 0; margin: 22px 0 0; }
+.salon-hero__ticks li { position: relative; padding-inline-start: 20px; color: var(--sl-muted); font-size: 14px; }
+.salon-hero__ticks li::before { content: '✓'; position: absolute; inset-inline-start: 0; color: var(--sl-primary); font-weight: 700; }
+@keyframes sl-spin { to { transform: rotate(360deg); } }
+
+/* گالری ------------------------------------------------------------------ */
+.salon-gallery-section { background: linear-gradient(180deg, var(--sl-soft), #fff); }
+.salon-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.salon-gallery img { width: 100%; height: 260px; object-fit: cover; border-radius: var(--sl-radius); box-shadow: var(--sl-shadow); display: block; }
+@media (max-width: 900px) { .salon-gallery { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .salon-gallery { grid-template-columns: 1fr; } }
+
+/* فوتر: دسترسی سریع (بازطراحی) ------------------------------------------ */
+.salon-footer__menu { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 18px; }
+.salon-footer__menu li { padding: 0; margin: 0; }
+.salon-footer__menu a { display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; color: #e8e5ea; text-decoration: none; transition: color .2s ease; }
+.salon-footer__menu a::before { content: '›'; color: var(--sl-accent); opacity: .85; }
+.salon-footer__menu a:hover { color: var(--sl-accent); }
+@media (max-width: 1024px) { .salon-hero__art { min-height: 380px; } }
+@media (max-width: 600px) { .salon-hero__art { min-height: 320px; margin-top: 10px; } .salon-hero__photo { width: 66%; } }

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>راهنمای نصب و مدیریت — سالن زیبایی رزگلد</title>
+<style>
+  :root { font-family: "Vazirmatn", Tahoma, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fffdf8; color: #2b2730; line-height: 2; }
+  .wrap { width: min(980px, 93vw); margin: 0 auto; padding: 40px 0 70px; }
+  h1 { color: #8a6a14; font-size: 30px; margin-bottom: 6px; }
+  h2 { color: #8a6a14; margin-top: 40px; border-bottom: 2px solid #f2e6c8; padding-bottom: 8px; }
+  h3 { color: #5b4a1f; margin-top: 24px; }
+  .lead { color: #6d6a75; }
+  .box { background: #fff; border-radius: 16px; padding: 22px 26px; box-shadow: 0 10px 30px rgba(138,106,20,.10); margin-top: 18px; }
+  code, pre { font-family: Consolas, monospace; }
+  code { background: #faf3e0; color: #6b5210; padding: 2px 7px; border-radius: 6px; font-size: 13px; }
+  pre { direction: ltr; text-align: left; background: #241f27; color: #ffe9b0; padding: 16px; border-radius: 12px; overflow-x: auto; }
+  ul, ol { padding-inline-start: 24px; }
+  li { margin: 7px 0; }
+  .tip { background: #fdf6e3; border-inline-start: 4px solid #d8b04a; border-radius: 10px; padding: 14px 18px; margin: 16px 0; }
+  .warn { background: #fff4f0; border-inline-start: 4px solid #d4694a; border-radius: 10px; padding: 14px 18px; margin: 16px 0; }
+  .step { display: flex; gap: 12px; align-items: flex-start; margin: 14px 0; }
+  .num { flex: 0 0 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg,#b98b2e,#e8c766); color: #3a2d10; font-weight: 800; display: grid; place-items: center; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+  th, td { text-align: right; padding: 10px 12px; border-bottom: 1px solid #eceaf0; vertical-align: top; }
+  th { background: #fdf6e3; color: #8a6a14; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>راهنمای نصب و مدیریت سایت سالن زیبایی رزگلد</h1>
+  <p class="lead">این بسته شامل پوستهٔ اختصاصی سایت و افزونهٔ نوبت‌دهی و فروشگاه است. دو فایل نصبی دارید: <code>salon-theme-v1.0.zip</code> و <code>salon-plugin-v1.0.zip</code>.</p>
+
+  <div class="tip">
+    <strong>راحت‌ترین راه:</strong> اگر ترجیح می‌دهید نصب را ما انجام دهیم، دسترسی سرور (سی‌پنل یا اطلاعات ورود) را بفرستید؛ ظرف چند دقیقه سایت را بالا می‌آوریم. راهنمای زیر هم قدم‌به‌قدم و ساده است و فقط از داخل پنل وردپرس انجام می‌شود، بدون خط فرمان.
+  </div>
+
+  <h2>۱. نصب از داخل پنل وردپرس (قدم‌به‌قدم)</h2>
+  <div class="box">
+    <div class="step"><div class="num">۱</div><div><strong>پوستهٔ مادر «آسترا» را نصب کنید.</strong><br>پیشخوان ← نمایش ← پوسته‌ها ← افزودن پوسته ← در کادر جست‌وجو بنویسید <code>Astra</code> ← روی <strong>نصب</strong> بزنید و بعد <strong>فعال‌سازی</strong>.</div></div>
+    <div class="step"><div class="num">۲</div><div><strong>ووکامرس را نصب کنید.</strong><br>پیشخوان ← افزونه‌ها ← افزودن افزونه ← جست‌وجوی <code>WooCommerce</code> ← <strong>نصب</strong> ← <strong>فعال‌سازی</strong>. اگر ویزارد راه‌اندازی باز شد، می‌توانید آن را رد کنید.</div></div>
+    <div class="step"><div class="num">۳</div><div><strong>پوستهٔ اختصاصی را بارگذاری کنید.</strong><br>نمایش ← پوسته‌ها ← افزودن پوسته ← <strong>بارگذاری پوسته</strong> ← فایل <code>salon-theme-v1.0.zip</code> را انتخاب کنید ← <strong>اکنون نصب کن</strong> ← <strong>فعال‌سازی</strong>.</div></div>
+    <div class="step"><div class="num">۴</div><div><strong>افزونهٔ سالن را بارگذاری کنید.</strong><br>افزونه‌ها ← افزودن افزونه ← <strong>بارگذاری افزونه</strong> ← فایل <code>salon-plugin-v1.0.zip</code> ← <strong>اکنون نصب کن</strong> ← <strong>فعال‌سازی</strong>. با فعال‌شدن، صفحه‌های سایت (خانه، خدمات، نوبت آنلاین، فروشگاه، تیم، کیف پول، پیگیری نوبت) و منوها خودکار ساخته می‌شوند.</div></div>
+    <div class="step"><div class="num">۵</div><div><strong>محتوا را بسازید.</strong><br>پیشخوان ← <strong>سالن زیبایی</strong> ← <strong>تنظیمات سالن</strong> ← دکمهٔ <strong>«ساخت دادهٔ نمونه»</strong> را بزنید تا خدمات، کارمندها و محصولات نمونه ساخته شوند. بعد از آن هر موردی را خواستید تغییر دهید یا پاک کنید.</div></div>
+    <div class="step"><div class="num">۶</div><div><strong>دو تنظیم کوچک پایانی.</strong><br>تنظیمات ← پیوندهای یکتا ← گزینهٔ <strong>نام نوشته</strong> ← ذخیره (یک‌بار). سپس تنظیمات ← خواندن ← «صفحهٔ نخست» = <strong>خانه</strong>. اگر از قبل درست بود، کاری لازم نیست.</div></div>
+
+    <div class="warn"><strong>مهم:</strong> اگر پیش از قدم ۱ پوستهٔ اختصاصی را فعال کنید، سایت قالب را نشان نمی‌دهد؛ چون این پوسته روی «آسترا» سوار می‌شود. پس ترتیب را رعایت کنید: آسترا ← ووکامرس ← پوستهٔ ما ← افزونهٔ ما.</div>
+  </div>
+
+  <h2>۲. نصب روی سرور (اختیاری، برای اوبونتو)</h2>
+  <div class="box">
+    <p>اگر به خط فرمان سرور دسترسی دارید و می‌خواهید همه‌چیز (Nginx، PHP، پایگاه داده، وردپرس فارسی، ووکامرس، آسترا، پوسته و افزونه، SSL) یک‌جا نصب شود:</p>
+    <pre>sudo bash install.sh --domain salon.example.com --email you@example.com</pre>
+    <p>در پایان آدرس سایت، نام کاربری و رمز مدیر نمایش داده می‌شود. با گزینهٔ <code>--skip-ssl</code> می‌توانید بدون دامنه نصب کنید.</p>
+  </div>
+
+  <h2>۳. اگر جایی گیر کردید</h2>
+  <div class="box">
+    <table>
+      <tr><th>چه می‌بینید</th><th>راه‌حل</th></tr>
+      <tr><td>«نصب پوسته ناموفق بود» یا پیام نیاز به پوستهٔ مادر</td><td>اول قالب <strong>Astra</strong> را نصب و فعال کنید (قدم ۱)، بعد پوستهٔ ما را.</td></tr>
+      <tr><td>صفحه سفید شد یا خطای ۵۰۰</td><td>افزونه‌ها را غیرفعال و دوباره فعال کنید. اگر برطرف نشد، همان لحظه به ما پیام بدهید.</td></tr>
+      <tr><td>خدمات، کارمندها یا محصولات خالی است</td><td>«سالن زیبایی ← تنظیمات سالن ← ساخت دادهٔ نمونه» را بزنید.</td></tr>
+      <tr><td>عکس‌ها یا صفحه‌ها باز نمی‌شود (خطای ۴۰۴)</td><td>تنظیمات ← پیوندهای یکتا ← «نام نوشته» ← ذخیره.</td></tr>
+      <tr><td>درگاه زیبال خطا می‌دهد</td><td>مرچنت‌کد را در «ووکامرس ← تنظیمات ← پرداخت‌ها ← زیبال» وارد کنید و تیک «حالت آزمایشی» را بردارید.</td></tr>
+      <tr><td>هر چیز دیگر</td><td>یک اسکرین‌شات از همان صفحه بفرستید یا دسترسی سرور را بدهید؛ سریع درستش می‌کنیم.</td></tr>
+    </table>
+  </div>
+
+  <h2>۴. وارد شدن به پنل مدیریت</h2>
+  <div class="box">
+    <ul>
+      <li>آدرس پیشخوان: <code>دامنه/wp-admin</code></li>
+      <li>پس از ورود، منوی <strong>«سالن زیبایی»</strong> در نوار کنار ظاهر می‌شود.</li>
+      <li>زیرمنوها: داشبورد، نوبت‌ها، خدمات، کارمندان، محصولات، سفارش‌ها، کیف پول، تنظیمات سالن.</li>
+    </ul>
+  </div>
+
+  <h2>۵. نوبت‌ها، خدمات و کارمندان</h2>
+  <div class="box">
+    <ul>
+      <li><strong>نوبت‌ها:</strong> در «سالن زیبایی ← نوبت‌ها» همهٔ رزروها را می‌بینید و وضعیت هر نوبت را به <strong>تأییدشده</strong>، <strong>لغوشده</strong> یا <strong>انجام‌شده</strong> تغییر می‌دهید.</li>
+      <li><strong>خدمات:</strong> برای هر خدمت قیمت، مدت (دقیقه) و توضیح کوتاه بگذارید.</li>
+      <li><strong>کارمندان:</strong> تخصص، روزهای حضور و خدمات قابل ارائه را تعیین کنید؛ ساعت‌های آزاد بر همان اساس حساب می‌شود.</li>
+    </ul>
+  </div>
+
+  <h2>۶. تنظیمات سالن (رنگ، لوگو، نام اپلیکیشن و متن‌ها)</h2>
+  <div class="box">
+    <p>همهٔ این‌ها از «سالن زیبایی ← تنظیمات سالن» قابل تغییر است:</p>
+    <ul>
+      <li>نام سالن و <strong>نام اپلیکیشن</strong> (همان چیزی که روی گوشی دیده می‌شود).</li>
+      <li><strong>لوگو</strong> (از رسانهٔ وردپرس).</li>
+      <li><strong>رنگ‌بندی:</strong> پالت پیش‌فرض «سفید صدفی و طلایی براق» و چند پالت آمادهٔ دیگر؛ علاوه بر آن <strong>تک‌تک رنگ‌ها</strong> (اصلی، تیره، تأکیدی، ملایم، دکمه و متن دکمه) را هم می‌توانید با انتخاب‌گر رنگ عوض کنید.</li>
+      <li>متن بنر، نوار اعلان، تلفن، نشانی، اینستاگرام و واتساپ.</li>
+      <li>ساعت کاری، فاصلهٔ نوبت‌ها و <strong>بیعانه</strong>.</li>
+    </ul>
+  </div>
+
+  <h2>۷. فروشگاه، کیف پول و درگاه زیبال</h2>
+  <div class="box">
+    <ul>
+      <li>محصولات را در «سالن زیبایی ← محصولات» یا «محصولات» اضافه کنید.</li>
+      <li>کیف پول: موجودی هر کاربر در «سالن زیبایی ← کیف پول» دیده و اصلاح می‌شود.</li>
+      <li>پرداخت از دو راه: <strong>درگاه زیبال</strong> و <strong>کیف پول</strong>. بیعانهٔ نوبت به‌صورت علی‌الحساب از مبلغ خدمت کم می‌شود.</li>
+      <li>برای فعال‌کردن پرداخت واقعی: ووکامرس ← تنظیمات ← پرداخت‌ها ← «زیبال (سالن رزگلد)» ← وارد کردن مرچنت‌کد و برداشتن تیک حالت آزمایشی.</li>
+    </ul>
+  </div>
+
+  <h2>۸. اپلیکیشن روی گوشی</h2>
+  <div class="box">
+    <p>سایت خودش نسخهٔ اپلیکیشن سبک دارد. کافی است آدرس سایت را در مرورگر گوشی باز کنید؛ پایین صفحه دکمهٔ <strong>«نصب اپلیکیشن»</strong> می‌آید. با زدن آن، آیکون و نام سالن روی صفحهٔ اصلی گوشی نصب می‌شود و اپ تمام‌صفحه باز می‌شود (اندروید و آیفون). اگر روی آیفون دکمه را ندیدید: دکمهٔ اشتراک‌گذاری مرورگر ← «Add to Home Screen».</p>
+    <p>نام و آیکون اپ از «تنظیمات سالن» می‌آید؛ پس هر تغییری بدهید، همان روی گوشی دیده می‌شود.</p>
+  </div>
+
+  <div class="box">
+    <strong>پشتیبانی:</strong> ۶ ماه پشتیبانی رایگان، آموزش پنل و بررسی سرعت پس از راه‌اندازی، در بستهٔ این پروژه گنجانده شده است. هر سؤالی داشتید همان‌جا بپرسید.
+  </div>
+</div>
+</body>
+</html>

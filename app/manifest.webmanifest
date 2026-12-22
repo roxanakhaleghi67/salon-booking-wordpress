@@ -1,0 +1,17 @@
+{
+  "name": "رزگلد بیوتی",
+  "short_name": "رزگلد بیوتی",
+  "description": "سالن زیبایی و فروشگاه لوازم آرایشی رزگلد: نوبت آنلاین و خرید محصولات.",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff0f2",
+  "theme_color": "#c43a56",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
