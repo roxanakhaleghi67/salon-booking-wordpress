@@ -2,11 +2,14 @@
 (function () {
   "use strict";
 
+  var STATIC = /[?&]static=1/.test(location.search);
+
   /* ---------- scroll reveal ---------- */
   var reveals = document.querySelectorAll("[data-reveal]");
   if (!reveals.length) {
     reveals = document.querySelectorAll(".section__head, .panel, .card, .stat, .wallet-balance, .cta-band, .feature, .stat-box");
   }
+  if (STATIC) { reveals.forEach(function (el) { el.classList.add("in"); }); }
   if ("IntersectionObserver" in window && reveals.length) {
     var ro = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -14,6 +17,13 @@
       });
     }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
     reveals.forEach(function (el) { el.classList.add("reveal"); ro.observe(el); });
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        reveals.forEach(function (el) {
+          if (el.getBoundingClientRect().top < window.innerHeight + 120) el.classList.add("in");
+        });
+      }, 500);
+    });
   } else {
     reveals.forEach(function (el) { el.classList.add("in"); });
   }
@@ -34,7 +44,12 @@
     requestAnimationFrame(step);
   }
   var counters = document.querySelectorAll("[data-count]");
-  if ("IntersectionObserver" in window && counters.length) {
+  if (STATIC) {
+    counters.forEach(function (el) {
+      var to = parseFloat(el.getAttribute("data-count")) || 0;
+      el.textContent = fa(to) + (el.getAttribute("data-suffix") || "");
+    });
+  } else if ("IntersectionObserver" in window && counters.length) {
     var co = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { runCount(e.target); co.unobserve(e.target); }
