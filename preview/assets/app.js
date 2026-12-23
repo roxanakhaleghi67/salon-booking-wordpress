@@ -170,7 +170,9 @@
   deco.className = "rg-floaties"; deco.setAttribute("aria-hidden", "true");
   deco.innerHTML = '<span class="rg-floaty rg-floaty--1">✿</span><span class="rg-floaty rg-floaty--2">✦</span>' +
     '<span class="rg-floaty rg-floaty--3">❀</span><span class="rg-floaty rg-floaty--4">✧</span>' +
-    '<span class="rg-floaty rg-floaty--5">❁</span><span class="rg-blob rg-blob--a"></span><span class="rg-blob rg-blob--b"></span>';
+    '<span class="rg-floaty rg-floaty--5">❁</span><span class="rg-floaty rg-floaty--6">✺</span>' +
+    '<span class="rg-floaty rg-floaty--7">✵</span>' +
+    '<span class="rg-blob rg-blob--a"></span><span class="rg-blob rg-blob--b"></span>';
   document.body.appendChild(deco);
 
   /* toast */
@@ -269,7 +271,7 @@
       cart = []; save(); refresh(); close(); return;
     }
     var chip = t.closest(".chip");
-    if (chip && /افزودن/.test(chip.textContent)) {
+    if (chip && chip.tagName !== "A" && /افزودن/.test(chip.textContent)) {
       var card = chip.closest(".card");
       if (card) {
         var h = card.querySelector("h3"), im = card.querySelector("img");
